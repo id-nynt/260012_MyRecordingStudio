@@ -6,6 +6,7 @@ session_start();
 <head>
     <title>My Recording Studio - User Login</title>
     <link rel="stylesheet" href="../css/style.css">
+    <meta name="google-site-verification" content="Kb1Mh_cKIHb3id_1JZJu3uuUC1fkpyRN-1MjoreGTpo" />
 </head>
 
 <body>
